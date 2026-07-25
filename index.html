@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Safe Carz Limited – Pakistan's Trusted Insurance Partner</title>
+<link rel="stylesheet" href="style.css"/>
+<style>
+/* ── HERO ──────────────────────────────────────────── */
+#hero{min-height:100vh;display:flex;align-items:center;background:var(--ink);color:#fff;position:relative;overflow:hidden;padding-top:80px}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 70% 40%,#3a0a07 0%,#0D0D0D 70%)}
+.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:60px 60px;mask-image:radial-gradient(ellipse at 60% 40%,black 30%,transparent 70%)}
+.hero-accent{position:absolute;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(192,57,43,.3) 0%,transparent 70%);top:-100px;right:-50px;pointer-events:none;animation:pulse 6s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:.8}50%{transform:scale(1.1);opacity:1}}
+.hero-content{position:relative;z-index:2;max-width:680px;padding:40px 0 96px}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:50px;padding:7px 16px 7px 10px;font-size:.8rem;font-weight:500;color:rgba(255,255,255,.75);margin-bottom:28px}
+.hero-badge-dot{width:8px;height:8px;border-radius:50%;background:var(--red-l);animation:blink 2s ease-in-out infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
+.hero-title{color:#fff;margin-bottom:20px;text-transform:uppercase;letter-spacing:.06em}
+.hero-title .accent{color:var(--red-l)}
+.hero-sub{color:rgba(255,255,255,.6);margin-bottom:36px;max-width:520px;font-size:1.05rem;line-height:1.7}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:56px}
+.hero-stats{display:flex;gap:40px;flex-wrap:wrap}
+.stat-item{display:flex;flex-direction:column;gap:4px}
+.stat-num{font-family:var(--ff-head);font-size:2.6rem;font-weight:400;letter-spacing:.06em;color:#fff}
+.stat-lbl{font-size:.72rem;font-weight:700;letter-spacing:.14em;color:rgba(255,255,255,.5);text-transform:uppercase}
+
+/* ── ESTIMATOR ─────────────────────────────────────── */
+#estimator{background:var(--white);border-radius:24px;padding:36px;box-shadow:var(--shadow-lg);max-width:920px;margin:-48px auto 0;position:relative;z-index:10}
+.est-title{font-family:var(--ff-head);font-size:1.6rem;font-weight:400;letter-spacing:.06em;text-transform:uppercase;margin-bottom:24px}
+.est-title span{color:var(--red)}
+.est-grid{display:grid;grid-template-columns:1fr 1fr 1fr auto;gap:16px;align-items:end}
+.est-field{display:flex;flex-direction:column;gap:8px}
+.est-field label{font-size:.75rem;font-weight:700;color:var(--ink-3);text-transform:uppercase;letter-spacing:.07em}
+.est-field select{padding:12px 16px;border:1.5px solid var(--paper-3);border-radius:var(--radius-sm);font-family:var(--ff-body);font-size:.93rem;background:var(--paper);color:var(--ink);transition:border-color var(--transition);appearance:none}
+.est-field select:focus{outline:none;border-color:var(--red)}
+.est-result{background:var(--paper-2);border-radius:var(--radius-sm);padding:16px 20px;display:flex;flex-direction:column;gap:4px;min-width:200px}
+.est-result .range-lbl{font-size:.72rem;font-weight:700;color:var(--ink-3);text-transform:uppercase;letter-spacing:.07em}
+.est-result .range-val{font-family:var(--ff-head);font-size:1.4rem;font-weight:400;letter-spacing:.04em;color:var(--red)}
+.est-result .range-note{font-size:.75rem;color:var(--ink-3)}
+@media(max-width:760px){.est-grid{grid-template-columns:1fr 1fr}#estimator{padding:24px;margin-top:-24px}}
+@media(max-width:480px){.est-grid{grid-template-columns:1fr}.hero-stats{gap:24px}}
+
+/* ── HOME FEATURED PLANS ───────────────────────────── */
+.featured-plans{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+@media(max-width:960px){.featured-plans{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.featured-plans{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<nav id="navbar"></nav>
+<div class="mobile-menu" id="mobile-menu"></div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-accent"></div>
+  <div class="container">
+    <div class="hero-content reveal">
+      <div class="hero-badge"><span class="hero-badge-dot"></span> SECP Approved Insurance Partner · Pakistan</div>
+      <h1 class="display hero-title">Protect Your<br/><span class="accent">Journey</span> with<br/>Safe Carz</h1>
+      <p class="hero-sub">Pakistan's most trusted vehicle insurance platform. Compare 20+ plans from 6 top insurers and get covered in minutes.</p>
+      <div class="hero-actions">
+        <a href="plans.html" class="btn btn-primary">Explore Plans <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        <a href="contact.html#quote" class="btn btn-outline" style="color:#fff;border-color:rgba(255,255,255,.3)">Get Free Quote</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item"><span class="stat-num" data-count="20">0+</span><span class="stat-lbl">Plans</span></div>
+        <div class="stat-item"><span class="stat-num" data-count="6">0</span><span class="stat-lbl">Insurers</span></div>
+        <div class="stat-item"><span class="stat-num">24/7</span><span class="stat-lbl">Support</span></div>
+        <div class="stat-item"><span class="stat-num" data-count="12000">0</span><span class="stat-lbl">Customers</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ESTIMATOR -->
+<div class="container">
+  <div id="estimator" class="reveal">
+    <h3 class="est-title">Get an instant <span>premium estimate</span></h3>
+    <div class="est-grid">
+      <div class="est-field"><label>Vehicle Type</label>
+        <select id="est-type" onchange="calcEstimate()">
+          <option value="">Select type</option>
+          <option value="car">Car / SUV</option>
+          <option value="bike">Motorcycle / Bike</option>
+          <option value="truck">Commercial Truck</option>
+        </select>
+      </div>
+      <div class="est-field"><label>Vehicle Make</label>
+        <select id="est-make" onchange="calcEstimate()">
+          <option value="">Select make</option>
+          <option value="suzuki">Suzuki</option>
+          <option value="toyota">Toyota</option>
+          <option value="honda">Honda</option>
+          <option value="kia">KIA</option>
+          <option value="hyundai">Hyundai</option>
+        </select>
+      </div>
+      <div class="est-field"><label>Model Year</label>
+        <select id="est-year" onchange="calcEstimate()">
+          <option value="">Select year</option>
+          <option value="2024">2024</option><option value="2023">2023</option>
+          <option value="2022">2022</option><option value="2021">2021</option>
+          <option value="2020">2020</option><option value="2019">2019</option>
+        </select>
+      </div>
+      <div class="est-result">
+        <span class="range-lbl">Estimated Annual Premium</span>
+        <span class="range-val" id="est-val">Select options above</span>
+        <span class="range-note" id="est-note">Actual price may vary</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- TRUST BAR -->
+<div id="trust-bar" style="margin-top:48px">
+  <div class="trust-inner">
+    <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> SECP Approved</div>
+    <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> 256-bit SSL Secured</div>
+    <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Claims in 24–48 hrs</div>
+    <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg> 12,000+ Customers</div>
+  </div>
+</div>
+
+<!-- FEATURED PLANS -->
+<section class="section">
+  <div class="container">
+    <div class="sec-header reveal">
+      <p class="label">Popular Coverage</p>
+      <h2 class="h2">Featured Insurance Plans</h2>
+      <p class="body-lg">Most chosen plans by our customers across Pakistan.</p>
+    </div>
+    <div class="featured-plans reveal" id="featured-plans"></div>
+    <div style="text-align:center;margin-top:40px" class="reveal">
+      <a href="plans.html" class="btn btn-outline">View All 20+ Plans <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- PARTNERS STRIP -->
+<section class="section" style="background:var(--paper-2)">
+  <div class="container">
+    <div class="sec-header reveal">
+      <p class="label">Insurance Partners</p>
+      <h2 class="h2">Trusted Partners</h2>
+    </div>
+    <div class="partners-grid">
+      <div class="partner-card reveal reveal-d1" onclick="window.open('https://www.zurich.com','_blank')"><div class="partner-logo" style="background:#003781">ZU</div><div class="partner-name">Zurich</div><div class="partner-link">Visit →</div></div>
+      <div class="partner-card reveal reveal-d2" onclick="window.open('https://www.aig.com','_blank')"><div class="partner-logo" style="background:#C0392B">AIG</div><div class="partner-name">AIG</div><div class="partner-link">Visit →</div></div>
+      <div class="partner-card reveal reveal-d3" onclick="window.open('https://www.allianz.com','_blank')"><div class="partner-logo" style="background:#003781">AL</div><div class="partner-name">Allianz</div><div class="partner-link">Visit →</div></div>
+      <div class="partner-card reveal reveal-d1" onclick="window.open('https://www.hdfcergo.com','_blank')"><div class="partner-logo" style="background:#E84C1E">HD</div><div class="partner-name">HDFC ERGO</div><div class="partner-link">Visit →</div></div>
+      <div class="partner-card reveal reveal-d2" onclick="window.open('https://www.icicilombard.com','_blank')"><div class="partner-logo" style="background:#F28C1E">IC</div><div class="partner-name">ICICI Lombard</div><div class="partner-link">Visit →</div></div>
+      <div class="partner-card reveal reveal-d3" onclick="window.open('https://www.bajajgeneralinsurance.com','_blank')"><div class="partner-logo" style="background:#E63027">BA</div><div class="partner-name">Bajaj Allianz</div><div class="partner-link">Visit →</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="section" style="background:var(--ink)">
+  <div class="container">
+    <div class="sec-header reveal" style="color:#fff">
+      <p class="label" style="color:rgba(255,255,255,.4)">Our Promise</p>
+      <h2 class="h2" style="color:#fff">Why Choose Safe Carz?</h2>
+    </div>
+    <div class="why-grid reveal">
+      <div class="why-item"><div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></div><h3>Competitive Prices</h3><p>Compare plans from 6 insurers and always get the best rate available.</p></div>
+      <div class="why-item"><div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div><h3>Quick Processing</h3><p>Policy in minutes, claim settlement in 24–48 hours. Minimal paperwork.</p></div>
+      <div class="why-item"><div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h3>SECP Approved</h3><p>Every partner insurer is vetted and approved by the SECP.</p></div>
+      <div class="why-item"><div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><h3>Expert Advisors</h3><p>Licensed advisors guide you to the right plan for your needs.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section">
+  <div class="container">
+    <div class="sec-header reveal"><p class="label">Customer Reviews</p><h2 class="h2">Trusted by Thousands</h2></div>
+    <div class="testimonials-wrapper reveal"><div class="testimonials-track" id="testi-track"></div></div>
+    <div class="testi-controls">
+      <button class="testi-btn" onclick="scrollTesti(-1)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 18l-6-6 6-6"/></svg></button>
+      <button class="testi-btn" onclick="scrollTesti(1)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 18l6-6-6-6"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="container" style="position:relative;z-index:1">
+    <div class="reveal">
+      <h2 class="h2">Ready to Protect Your Vehicle?</h2>
+      <p class="body-lg">Get a free, no-obligation quote in under 2 minutes.</p>
+      <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap">
+        <a href="contact.html#quote" class="btn btn-white">Get Free Quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        <a href="https://wa.me/922111222333" target="_blank" class="btn btn-outline" style="color:#fff;border-color:rgba(255,255,255,.4)">WhatsApp Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer id="footer"></footer>
+
+<a id="wa-btn" href="https://wa.me/922111222333" target="_blank" aria-label="WhatsApp">
+  <span class="wa-tooltip">Chat with us!</span>
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+</a>
+
+<script src="shared.js"></script>
+<script>
+injectNav('home', true);
+injectFooter();
+setTimeout(animateCounters, 400);
+renderTestimonials('testi-track');
+
+// Featured plans
+document.getElementById('featured-plans').innerHTML = PLANS.slice(0,3).map(p => `
+  <div class="plan-card${p.featured?' featured':''} reveal" data-id="${p.id}">
+    ${p.tag?`<div class="plan-badge">${p.tag}</div>`:''}
+    <div class="plan-header">
+      <div class="plan-insurer">${p.insurer}</div>
+      <div class="plan-name">${p.name}</div>
+      <div class="plan-type">${p.type.includes('four')?'Four Wheeler':'Two Wheeler'} · ${p.type.includes('comprehensive')?'Comprehensive':'Third Party'}</div>
+    </div>
+    <div class="plan-body">
+      <div class="plan-price"><span class="from">from</span><span class="amount">Rs. ${p.price}</span><span class="period">/year</span></div>
+      <div class="plan-features">${p.features.map(f=>`<div class="plan-feature"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>${f}</div>`).join('')}</div>
+    </div>
+    <div class="plan-card-footer">
+      <a href="contact.html#quote" class="btn btn-primary btn-sm">Get Quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      <a href="plans.html" style="font-size:.82rem;color:var(--red)">View All →</a>
+    </div>
+  </div>`).join('');
+observeReveal();
+
+function calcEstimate(){
+  const type=document.getElementById('est-type').value;
+  const make=document.getElementById('est-make').value;
+  const year=document.getElementById('est-year').value;
+  const el=document.getElementById('est-val');
+  const note=document.getElementById('est-note');
+  if(!type||!make||!year){el.textContent='Select all options';note.textContent='';return;}
+  const base={car:{suzuki:95000,toyota:145000,honda:135000,kia:130000,hyundai:125000},bike:{suzuki:18000,toyota:20000,honda:22000,kia:0,hyundai:0},truck:{suzuki:200000,toyota:250000,honda:0,kia:180000,hyundai:0}};
+  const ageDiscount={2024:1,2023:.95,2022:.88,2021:.82,2020:.76,2019:.7};
+  let val=(base[type]?.[make]||85000)*(ageDiscount[year]||.8);
+  if(!val){el.textContent='Not available';note.textContent='Contact us for a quote';return;}
+  const low=Math.round(val/1000)*1000;
+  const high=Math.round(val*1.3/1000)*1000;
+  el.textContent=`Rs. ${low.toLocaleString()} – ${high.toLocaleString()}`;
+  note.textContent='Per year · Actual rate may vary';
+}
+</script>
+</body>
+</html>

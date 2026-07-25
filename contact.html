@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Contact Us – Safe Carz Limited</title>
+<link rel="stylesheet" href="style.css"/>
+<style>
+.contact-layout{display:grid;grid-template-columns:1fr 1.4fr;gap:48px;align-items:start}
+.contact-info-stack{display:flex;flex-direction:column;gap:14px}
+.map-box{background:var(--paper-2);border:1.5px solid var(--paper-3);border-radius:16px;overflow:hidden;height:220px;display:flex;align-items:center;justify-content:center;margin-top:24px;font-family:var(--ff-head);font-size:1rem;letter-spacing:.06em;color:var(--ink-3);text-transform:uppercase;flex-direction:column;gap:8px;cursor:pointer;transition:var(--transition)}
+.map-box:hover{border-color:var(--red)}
+.map-box svg{width:36px;height:36px;color:var(--red)}
+.form-success{display:none;text-align:center;padding:40px 20px}
+.form-success .check-circle{width:72px;height:72px;border-radius:50%;background:#EAF3DE;display:flex;align-items:center;justify-content:center;margin:0 auto 20px}
+.form-success h3{font-family:var(--ff-head);font-size:1.8rem;letter-spacing:.05em;text-transform:uppercase;margin-bottom:10px;color:var(--ink)}
+.form-success p{color:var(--ink-3);font-size:.95rem}
+@media(max-width:860px){.contact-layout{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<nav id="navbar"></nav>
+<div class="mobile-menu" id="mobile-menu"></div>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="page-hero-bg"></div>
+  <div class="page-hero-grid"></div>
+  <div class="container page-hero-content">
+    <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Contact Us</span></div>
+    <p class="label">We're Here to Help</p>
+    <h1 class="h2">Contact Safe Carz</h1>
+    <p>Reach our team through any channel. We respond within minutes — not days.</p>
+  </div>
+</div>
+
+<!-- CONTACT CARDS -->
+<section class="section-sm">
+  <div class="container">
+    <div class="contact-cards reveal">
+      <a href="tel:+922111222333" class="contact-card">
+        <div class="contact-card-icon" style="background:#E6F1FB;color:#185FA5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.99 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.9 1.25h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+        <div class="contact-card-body"><div class="contact-card-label">Call Us</div><div class="contact-card-value">+92-21-111-222-333</div><div class="contact-card-sub">Available 24/7 · Tap to call</div></div>
+        <div class="contact-card-arrow">→</div>
+      </a>
+      <a href="mailto:haptech146@gmail.com" class="contact-card">
+        <div class="contact-card-icon" style="background:#FAECE7;color:#993C1D"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+        <div class="contact-card-body"><div class="contact-card-label">Email Us</div><div class="contact-card-value">haptech146@gmail.com</div><div class="contact-card-sub">Reply within 2 hours · Tap to email</div></div>
+        <div class="contact-card-arrow">→</div>
+      </a>
+      <a href="https://wa.me/922111222333" target="_blank" class="contact-card contact-card-green">
+        <div class="contact-card-icon" style="background:#dcfce7;color:#166534"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></div>
+        <div class="contact-card-body"><div class="contact-card-label">WhatsApp</div><div class="contact-card-value">+92-21-111-222-333</div><div class="contact-card-sub">Fastest response · Tap to chat</div></div>
+        <div class="contact-card-arrow">→</div>
+      </a>
+      <a href="https://www.google.com/maps/place/APTECH+Computer+Education+F.B+.Area/@24.9316489,67.0326583,14z/data=!4m10!1m2!2m1!1sAptech+Karachi+Pakistan!3m6!1s0x3eb33f684a577aa1:0x8eef9ba9639151a5!8m2!3d24.9316489!4d67.0687072!15sChdBcHRlY2ggS2FyYWNoaSBQYWtpc3RhbiIDiAEBkgEDaXV04AEA!16s%2Fg%2F11csrg2rbx?entry=ttu&g_ep=EgoyMDI2MDQwMS4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="contact-card">
+        <div class="contact-card-icon" style="background:#EEEDFE;color:#534AB7"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+        <div class="contact-card-body"><div class="contact-card-label">Visit Us</div><div class="contact-card-value">Aptech, F.B.A, Karachi</div><div class="contact-card-sub">Sindh, Pakistan · Tap for directions</div></div>
+        <div class="contact-card-arrow">→</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE FORM + MAP -->
+<section id="quote" class="section" style="background:var(--paper-2)">
+  <div class="container">
+    <div class="contact-layout">
+      <!-- Left: info -->
+      <div class="reveal">
+        <p class="label" style="margin-bottom:12px">Office Hours</p>
+        <h2 class="h2" style="margin-bottom:16px">Get in Touch</h2>
+        <p class="body-lg" style="margin-bottom:28px">Whether you have a question, need a quote, or want to file a claim — we're here.</p>
+        <div style="display:flex;flex-direction:column;gap:10px;margin-bottom:28px">
+          <div style="display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--paper-3);font-size:.88rem"><span style="font-weight:600;color:var(--ink)">Monday – Friday</span><span style="color:var(--ink-3)">9:00 AM – 6:00 PM</span></div>
+          <div style="display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--paper-3);font-size:.88rem"><span style="font-weight:600;color:var(--ink)">Saturday</span><span style="color:var(--ink-3)">10:00 AM – 4:00 PM</span></div>
+          <div style="display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--paper-3);font-size:.88rem"><span style="font-weight:600;color:var(--ink)">Claims Helpline</span><span style="color:var(--red);font-weight:600">24/7 Always Open</span></div>
+        </div>
+        <div class="contact-info-stack">
+          <a href="tel:+922111222333" class="contact-link" style="background:var(--white);border-color:var(--paper-3);color:var(--ink-2)"><span class="contact-icon">📞</span> +92-21-111-222-333</a>
+          <a href="mailto:haptech146@gmail.com" class="contact-link" style="background:var(--white);border-color:var(--paper-3);color:var(--ink-2)"><span class="contact-icon">✉️</span> haptech146@gmail.com</a>
+          <a href="https://wa.me/922111222333" target="_blank" class="contact-link contact-link-wa"><span class="contact-icon">💬</span> WhatsApp: +92-21-111-222-333</a>
+        </div>
+        <div class="map-box" onclick="window.open('https://maps.google.com/?q=Aptech+Karachi+Pakistan','_blank')">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>Aptech, F.B.A, Karachi — Tap for Directions</span>
+        </div>
+      </div>
+
+      <!-- Right: form -->
+      <div class="reveal">
+        <div class="quote-form" id="quote-form-wrap">
+          <h3 style="font-family:var(--ff-head);font-size:1.8rem;letter-spacing:.05em;text-transform:uppercase;margin-bottom:8px">Get a Free Quote</h3>
+          <p style="font-size:.88rem;color:var(--ink-3);margin-bottom:24px">Fill in your details and we'll send you personalised plan recommendations.</p>
+          <div class="form-steps">
+            <button class="form-step-tab active" id="tab-1" onclick="goStep(1)">1. Vehicle</button>
+            <button class="form-step-tab" id="tab-2" onclick="goStep(2)">2. Coverage</button>
+            <button class="form-step-tab" id="tab-3" onclick="goStep(3)">3. Your Info</button>
+          </div>
+
+          <!-- Step 1 -->
+          <div class="form-panel active" id="panel-1">
+            <div class="form-row">
+              <div class="form-field"><label>Vehicle Type</label>
+                <select id="q-vtype"><option value="">Select type</option><option>Car / SUV</option><option>Motorcycle / Bike</option><option>Commercial Truck</option></select>
+              </div>
+              <div class="form-field"><label>Vehicle Make</label>
+                <select id="q-make"><option value="">Select make</option><option>Suzuki</option><option>Toyota</option><option>Honda</option><option>KIA</option><option>Hyundai</option><option>Other</option></select>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-field"><label>Model Year</label>
+                <select id="q-year"><option value="">Select year</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option><option>2020</option><option>2019</option><option>2018 or older</option></select>
+              </div>
+              <div class="form-field"><label>Vehicle Value (Rs.)</label>
+                <select id="q-value"><option value="">Estimated value</option><option>Under 500,000</option><option>500,000 – 1,000,000</option><option>1,000,000 – 2,000,000</option><option>2,000,000 – 4,000,000</option><option>Over 4,000,000</option></select>
+              </div>
+            </div>
+            <div class="form-nav"><span></span><button class="btn btn-primary" onclick="goStep(2)">Next: Coverage <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button></div>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="form-panel" id="panel-2">
+            <div class="form-row full">
+              <div class="form-field"><label>Coverage Type</label>
+                <select id="q-ctype"><option value="">Select coverage</option><option>Comprehensive (Full Cover)</option><option>Third Party Only</option><option>Third Party + Fire & Theft</option></select>
+              </div>
+            </div>
+            <div class="form-row full">
+              <div class="form-field"><label>Additional Coverage (optional)</label>
+                <select id="q-addon"><option value="">None</option><option>Zero Depreciation</option><option>Roadside Assistance</option><option>Engine Protection</option><option>All of the above</option></select>
+              </div>
+            </div>
+            <div class="form-row full">
+              <div class="form-field"><label>Budget (Annual Premium)</label>
+                <select id="q-budget"><option value="">Select budget</option><option>Under Rs. 30,000</option><option>Rs. 30,000 – 60,000</option><option>Rs. 60,000 – 100,000</option><option>Rs. 100,000 – 150,000</option><option>Over Rs. 150,000</option></select>
+              </div>
+            </div>
+            <div class="form-nav">
+              <button class="btn btn-outline btn-sm" onclick="goStep(1)">← Back</button>
+              <button class="btn btn-primary" onclick="goStep(3)">Next: Your Info <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button>
+            </div>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="form-panel" id="panel-3">
+            <div class="form-row">
+              <div class="form-field"><label>Full Name</label><input type="text" id="q-name" placeholder="Ahmed Khan"/></div>
+              <div class="form-field"><label>City</label><input type="text" id="q-city" placeholder="Karachi"/></div>
+            </div>
+            <div class="form-row">
+              <div class="form-field"><label>Phone Number</label><input type="tel" id="q-phone" placeholder="+92-300-1234567"/></div>
+              <div class="form-field"><label>Email Address</label><input type="email" id="q-email" placeholder="you@example.com"/></div>
+            </div>
+            <div class="form-row full">
+              <div class="form-field"><label>Message (optional)</label><textarea id="q-msg" placeholder="Any specific requirements or questions..."></textarea></div>
+            </div>
+            <div class="form-nav">
+              <button class="btn btn-outline btn-sm" onclick="goStep(2)">← Back</button>
+              <button class="btn btn-primary" onclick="submitQuote()">Send Quote Request <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button>
+            </div>
+          </div>
+
+          <!-- Success -->
+          <div class="form-success" id="form-success">
+            <div class="check-circle"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#3B6D11" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <h3>Quote Request Sent!</h3>
+            <p>Thank you! Our advisors will contact you within 2 hours with personalised plan recommendations.</p>
+            <p style="margin-top:12px;font-size:.85rem;color:var(--ink-3)">Or call us now: <a href="tel:+922111222333" style="color:var(--red);font-weight:600">+92-21-111-222-333</a></p>
+            <a href="plans.html" class="btn btn-primary" style="margin-top:24px">Browse Plans <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section-sm">
+  <div class="container">
+    <div class="sec-header reveal"><p class="label">Common Questions</p><h2 class="h2">FAQ</h2></div>
+    <div class="faq-list" id="faq-list"></div>
+  </div>
+</section>
+
+<footer id="footer"></footer>
+<a id="wa-btn" href="https://wa.me/922111222333" target="_blank" aria-label="WhatsApp"><span class="wa-tooltip">Chat with us!</span><svg viewBox="0 0 24 24" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></a>
+
+<script src="shared.js"></script>
+<script>
+injectNav('contact', true);
+injectFooter();
+renderFAQ('faq-list');
+
+// Scroll to quote form if #quote in URL
+if(window.location.hash === '#quote') {
+  setTimeout(() => document.getElementById('quote').scrollIntoView({behavior:'smooth'}), 300);
+}
+
+let currentStep = 1;
+function goStep(step) {
+  document.querySelectorAll('.form-panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.form-step-tab').forEach(t => t.classList.remove('active'));
+  document.getElementById('panel-'+step).classList.add('active');
+  document.getElementById('tab-'+step).classList.add('active');
+  currentStep = step;
+}
+
+function submitQuote() {
+  const name = document.getElementById('q-name').value.trim();
+  const phone = document.getElementById('q-phone').value.trim();
+  if(!name || !phone) { alert('Please enter your name and phone number to continue.'); return; }
+  document.querySelectorAll('.form-panel,.form-steps,h3,.quote-form > p').forEach(el => el.style.display = 'none');
+  document.getElementById('form-success').style.display = 'block';
+}
+</script>
+</body>
+</html>

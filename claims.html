@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Claims Process – Safe Carz Limited</title>
+<link rel="stylesheet" href="style.css"/>
+<style>
+.claim-doc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.claim-doc{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:20px;display:flex;align-items:flex-start;gap:12px}
+.claim-doc-num{font-family:var(--ff-head);font-size:1.6rem;color:var(--red-l);letter-spacing:.04em;flex-shrink:0;line-height:1}
+.claim-doc h4{font-family:var(--ff-head);font-size:1rem;letter-spacing:.05em;text-transform:uppercase;color:#fff;margin-bottom:4px}
+.claim-doc p{font-size:.82rem;color:rgba(255,255,255,.5);line-height:1.5}
+.timeline{max-width:640px;margin:0 auto;position:relative}
+.timeline::before{content:'';position:absolute;left:28px;top:0;bottom:0;width:2px;background:var(--paper-3)}
+.tl-item{display:flex;gap:24px;margin-bottom:32px;position:relative}
+.tl-dot{width:56px;height:56px;border-radius:50%;background:var(--white);border:2px solid var(--paper-3);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-family:var(--ff-head);font-size:1.1rem;color:var(--ink-3);position:relative;z-index:1;transition:var(--transition)}
+.tl-item.active .tl-dot{background:var(--red);border-color:var(--red);color:#fff;box-shadow:0 0 24px rgba(192,57,43,.35)}
+.tl-content{padding-top:12px}
+.tl-content h4{font-family:var(--ff-head);font-size:1.2rem;letter-spacing:.05em;text-transform:uppercase;color:var(--ink);margin-bottom:6px}
+.tl-content p{font-size:.88rem;color:var(--ink-3);line-height:1.6}
+.tl-time{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--red);background:#FCEBEB;padding:3px 10px;border-radius:20px;margin-top:8px}
+@media(max-width:640px){.claim-doc-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<nav id="navbar"></nav>
+<div class="mobile-menu" id="mobile-menu"></div>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="page-hero-bg"></div>
+  <div class="page-hero-grid"></div>
+  <div class="container page-hero-content">
+    <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Claims</span></div>
+    <p class="label">Simple & Fast</p>
+    <h1 class="h2">Claims Process</h1>
+    <p>Filing a claim should be stress-free. We guide you through every step and ensure settlement within 24–48 hours.</p>
+    <div style="margin-top:28px;display:flex;gap:14px;flex-wrap:wrap">
+      <a href="tel:+922111222333" class="btn btn-primary">Call 24/7 Helpline <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.99 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.9 1.25h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
+      <a href="https://wa.me/922111222333" target="_blank" class="btn btn-outline" style="color:#fff;border-color:rgba(255,255,255,.35)">WhatsApp Claim</a>
+    </div>
+  </div>
+</div>
+
+<!-- TIMELINE -->
+<section class="section">
+  <div class="container">
+    <div class="sec-header reveal">
+      <p class="label">Step by Step</p>
+      <h2 class="h2">How Claims Work</h2>
+      <p class="body-lg">Four simple steps from incident to settlement.</p>
+    </div>
+    <div class="timeline reveal">
+      <div class="tl-item active">
+        <div class="tl-dot">01</div>
+        <div class="tl-content">
+          <h4>Report the Incident</h4>
+          <p>Call our 24/7 helpline at <a href="tel:+922111222333" style="color:var(--red);font-weight:600">+92-21-111-222-333</a> or message us on <a href="https://wa.me/922111222333" style="color:var(--red);font-weight:600">WhatsApp</a> within 24 hours of the incident. Do not move the vehicle if there is an accident.</p>
+          <span class="tl-time">Within 24 hours of incident</span>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot">02</div>
+        <div class="tl-content">
+          <h4>Document & Survey</h4>
+          <p>Take clear photos of the damage from multiple angles. Our surveyor will visit your location or you can upload photos through our claims portal. You will receive a case reference number.</p>
+          <span class="tl-time">Within 4–6 hours of reporting</span>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot">03</div>
+        <div class="tl-content">
+          <h4>Claim Review</h4>
+          <p>Our team reviews your submitted claim and documentation. We will contact you with a preliminary settlement offer or request any additional information needed.</p>
+          <span class="tl-time">Within 24 hours</span>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot">04</div>
+        <div class="tl-content">
+          <h4>Settlement</h4>
+          <p>Once approved, receive direct payment to your bank account or a repair authorization letter for our network of approved workshops across Pakistan.</p>
+          <span class="tl-time">Within 48 hours of approval</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DOCUMENTS -->
+<section class="section" style="background:var(--ink)">
+  <div class="container">
+    <div class="sec-header reveal" style="color:#fff">
+      <p class="label" style="color:rgba(255,255,255,.4)">Be Prepared</p>
+      <h2 class="h2" style="color:#fff">Documents You'll Need</h2>
+      <p class="body-lg" style="color:rgba(255,255,255,.5)">Having these ready speeds up your claim significantly.</p>
+    </div>
+    <div class="claim-doc-grid reveal">
+      <div class="claim-doc"><span class="claim-doc-num">01</span><div><h4>Vehicle Registration</h4><p>Original registration certificate (RC book) of the insured vehicle.</p></div></div>
+      <div class="claim-doc"><span class="claim-doc-num">02</span><div><h4>Insurance Policy</h4><p>Your Safe Carz policy document with policy number and coverage details.</p></div></div>
+      <div class="claim-doc"><span class="claim-doc-num">03</span><div><h4>Driver's CNIC</h4><p>National ID of the driver who was operating the vehicle at the time.</p></div></div>
+      <div class="claim-doc"><span class="claim-doc-num">04</span><div><h4>FIR (if theft/major accident)</h4><p>First Information Report from the nearest police station, within 24 hours.</p></div></div>
+      <div class="claim-doc"><span class="claim-doc-num">05</span><div><h4>Photos of Damage</h4><p>Clear photos of all damaged areas from at least 4 angles, plus the full vehicle.</p></div></div>
+      <div class="claim-doc"><span class="claim-doc-num">06</span><div><h4>Bank Details</h4><p>Bank account number and IBAN for direct settlement transfer.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section-sm" style="background:var(--paper-2)">
+  <div class="container">
+    <div class="sec-header reveal">
+      <p class="label">Claims FAQ</p>
+      <h2 class="h2">Common Claims Questions</h2>
+    </div>
+    <div class="faq-list" id="faq-list"></div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="container" style="position:relative;z-index:1">
+    <div class="reveal">
+      <h2 class="h2">Need to File a Claim Now?</h2>
+      <p class="body-lg">Our claims team is available 24/7. Call or WhatsApp us immediately.</p>
+      <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap">
+        <a href="tel:+922111222333" class="btn btn-white">Call Now: +92-21-111-222-333 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.99 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.9 1.25h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
+        <a href="https://wa.me/922111222333" target="_blank" class="btn btn-outline" style="color:#fff;border-color:rgba(255,255,255,.4)">WhatsApp Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer id="footer"></footer>
+<a id="wa-btn" href="https://wa.me/922111222333" target="_blank" aria-label="WhatsApp"><span class="wa-tooltip">Chat with us!</span><svg viewBox="0 0 24 24" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></a>
+
+<script src="shared.js"></script>
+<script>
+injectNav('claims', true)
+injectFooter();
+renderFAQ('faq-list');
+</script>
+</body>
+</html>
